@@ -1,0 +1,40 @@
+# --- Python bytecode / caches ---
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# --- Virtual environments ---
+venv/
+.venv/
+.env/
+ENV/
+
+# --- Environment variables / secrets ---
+.env
+.env.*
+!.env.example
+!.env.sample
+
+# --- OS / editor junk ---
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# --- Reports / generated artifacts ---
+reports/
+*.log
+
+# --- Build / packaging ---
+build/
+dist/
+*.egg-info/
+pip-wheel-metadata/
+
+# --- Jupyter ---
+.ipynb_checkpoints/
